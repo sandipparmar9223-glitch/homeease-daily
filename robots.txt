@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://sandipparmar9223-glitch.github.io/homeease-daily/sitemap.xml
+
